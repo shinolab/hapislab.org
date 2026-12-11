@@ -15,9 +15,9 @@
   "dependencies": {
     "@astro-community/astro-embed-twitter": "^0.5.11",
     "@astrojs/markdown-remark": "^7.3.10",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
     "csv-parse": "^7.0.3",
     "js-yaml": "^5.5.0",
     "pagefind": "^1.6.0",
