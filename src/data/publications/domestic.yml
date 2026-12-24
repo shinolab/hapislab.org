@@ -1,5 +1,17 @@
 - year: 2026
   authors:
+    - 西川 剛
+    - 松林 篤
+    - 牧野 泰才
+    - 篠田 裕之
+  title: 空中超音波触覚提示への応用に向けた深度測定の高速化
+  booktitle: 第27回計測自動制御学会 システムインテグレーション部門講演会
+  pages: 3D4-21
+  eventDate: Dec.8-10
+  location: 大阪
+
+- year: 2026
+  authors:
     - 太田 海斗
     - 松林 篤
     - 牧野 泰才
